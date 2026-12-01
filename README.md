@@ -8,12 +8,12 @@ not a certification exam, so the domains and weights are Astrona's own and
 
 | Stage | Domain | Weight | Content | Status |
 | --- | --- | --- | --- | --- |
-| STG001 | Linux And The Shell | 10 % | [ATS148](https://github.com/astrona-io/ATS148) | Draft, labs not yet tested |
-| STG002 | Files And The Filesystem | 20 % | [ATS149](https://github.com/astrona-io/ATS149) | Draft, labs not yet tested |
-| STG003 | Users, Groups And Permissions | 20 % | [ATS150](https://github.com/astrona-io/ATS150) | Draft, labs not yet tested |
-| STG004 | Text, Pipes And The Environment | 15 % | [ATS151](https://github.com/astrona-io/ATS151) | Draft, labs not yet tested |
-| STG005 | Processes And Services | 20 % | [ATS152](https://github.com/astrona-io/ATS152) | Draft, labs not yet tested |
-| STG006 | Packages, Disks And Remote Access | 15 % | [ATS153](https://github.com/astrona-io/ATS153) | Draft, labs not yet tested |
+| STG001 | Linux And The Shell | 10 % | [ATS148](https://github.com/astrona-io/ATS148) | Alpha, labs not yet tested |
+| STG002 | Files And The Filesystem | 20 % | [ATS149](https://github.com/astrona-io/ATS149) | Alpha, labs not yet tested |
+| STG003 | Users, Groups And Permissions | 20 % | [ATS150](https://github.com/astrona-io/ATS150) | Alpha, labs not yet tested |
+| STG004 | Text, Pipes And The Environment | 15 % | [ATS151](https://github.com/astrona-io/ATS151) | Alpha, labs not yet tested |
+| STG005 | Processes And Services | 20 % | [ATS152](https://github.com/astrona-io/ATS152) | Alpha, labs not yet tested |
+| STG006 | Packages, Disks And Remote Access | 15 % | [ATS153](https://github.com/astrona-io/ATS153) | Alpha, labs not yet tested |
 
 Every playground and lab is an Ubuntu 24.04 QEMU virtual machine. The pages
 use Debian and Ubuntu commands, with notes for Fedora and RHEL. The source for

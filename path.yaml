@@ -13,7 +13,7 @@ metadata:
     runs on your own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -58,7 +58,7 @@ spec:
         - "What Is Linux?"
         - "The Terminal And The Shell"
         - "Getting Help"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS148
           repository: "https://github.com/astrona-io/ATS148"
@@ -74,7 +74,7 @@ spec:
         - "Working With Files"
         - "Edit Files With nano And vim"
         - "Find Files And Links"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS149
           repository: "https://github.com/astrona-io/ATS149"
@@ -89,7 +89,7 @@ spec:
         - "Users And Root"
         - "File Permissions"
         - "Ownership And Umask"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS150
           repository: "https://github.com/astrona-io/ATS150"
@@ -105,7 +105,7 @@ spec:
         - "Search Text With grep"
         - "Pipes And Redirection"
         - "Environment Variables And PATH"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS151
           repository: "https://github.com/astrona-io/ATS151"
@@ -121,7 +121,7 @@ spec:
         - "Signals"
         - "Services With systemd"
         - "Logs With journalctl"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS152
           repository: "https://github.com/astrona-io/ATS152"
@@ -136,7 +136,7 @@ spec:
         - "Install Software With apt"
         - "Disks, Partitions And Mounts"
         - "Remote Access With SSH"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS153
           repository: "https://github.com/astrona-io/ATS153"
