@@ -1,0 +1,144 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP028
+  slug: linux-fundamentals
+  title: "Linux Fundamentals"
+  description: >-
+    The Linux Fundamentals track: one course per domain — what Linux is and
+    how to use the shell, files and the filesystem, users, groups and
+    permissions, text, pipes and the environment, processes and services,
+    and packages, disks and remote access — with readings, ungraded
+    playgrounds and graded hands-on labs in an Ubuntu virtual machine that
+    runs on your own computer with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Linux"
+    - "Shell"
+    - "Command Line"
+    - "System Administration"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Beginners who have never used Linux and want the base for containers and Kubernetes."
+  difficulty: "Beginner"
+
+  # Linux Fundamentals is an Astrona course, not a certification exam. The
+  # domains and their weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "None. You only need to use a web browser and a keyboard."
+    - "A computer that can run the Astrona CLI with QEMU, for the playgrounds and labs."
+
+  learningOutcomes:
+    - "Explain what Linux and a distribution are, work in the bash shell with history and Tab completion, and find answers in the manual pages and built-in help."
+    - "Find your way in the filesystem layout, create, copy, move and remove files and folders, edit files in nano and vim, and find files, commands and links."
+    - "Manage users and groups, use sudo, read and set permissions, change ownership and set a umask for a shared folder."
+    - "Read and follow log files, search text with grep, chain commands with pipes and redirection, and set environment variables and PATH in .bashrc."
+    - "Find and control processes, send signals, start and enable services with systemctl, and find why a service fails with journalctl."
+    - "Install and remove packages with apt, partition, format and mount a disk, and log in to another machine with an SSH key."
+
+  # One stage per domain. Weights follow the path's own domain plan and add
+  # up to 100. Each stage's learningOutcomes are the module titles of its
+  # repository; the repository manifest lists one module per entry.
+  stages:
+    - id: "ATP028-STG001"
+      title: "Linux And The Shell"
+      description: "What Linux is (the kernel, distributions and where Linux runs), the terminal and the bash shell with commands, options, arguments, history and Tab completion, and getting help from manual pages and the built-in help."
+      weight: 10
+      learningOutcomes:
+        - "What Is Linux?"
+        - "The Terminal And The Shell"
+        - "Getting Help"
+      maturity: draft
+      content:
+        - ref: ATS148
+          repository: "https://github.com/astrona-io/ATS148"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP028-STG002"
+      title: "Files And The Filesystem"
+      description: "The filesystem layout and paths, creating, copying, moving and removing files and folders, editing files in nano and vim, and finding files, commands and symbolic links."
+      weight: 20
+      learningOutcomes:
+        - "The Filesystem Layout"
+        - "Working With Files"
+        - "Edit Files With nano And vim"
+        - "Find Files And Links"
+      maturity: draft
+      content:
+        - ref: ATS149
+          repository: "https://github.com/astrona-io/ATS149"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP028-STG003"
+      title: "Users, Groups And Permissions"
+      description: "Users, groups, root and sudo, reading and changing permissions with chmod, and ownership, chown and the umask for shared folders."
+      weight: 20
+      learningOutcomes:
+        - "Users And Root"
+        - "File Permissions"
+        - "Ownership And Umask"
+      maturity: draft
+      content:
+        - ref: ATS150
+          repository: "https://github.com/astrona-io/ATS150"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP028-STG004"
+      title: "Text, Pipes And The Environment"
+      description: "Viewing and following text files, searching with grep, pipes and redirection to build one-line reports, and environment variables, PATH and .bashrc."
+      weight: 15
+      learningOutcomes:
+        - "View And Follow Text Files"
+        - "Search Text With grep"
+        - "Pipes And Redirection"
+        - "Environment Variables And PATH"
+      maturity: draft
+      content:
+        - ref: ATS151
+          repository: "https://github.com/astrona-io/ATS151"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP028-STG005"
+      title: "Processes And Services"
+      description: "Processes and how to find them, signals and stopping programs, systemd services with systemctl, and reading logs with journalctl."
+      weight: 20
+      learningOutcomes:
+        - "Processes"
+        - "Signals"
+        - "Services With systemd"
+        - "Logs With journalctl"
+      maturity: draft
+      content:
+        - ref: ATS152
+          repository: "https://github.com/astrona-io/ATS152"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP028-STG006"
+      title: "Packages, Disks And Remote Access"
+      description: "Installing, updating and removing software with apt, disks, partitions, filesystems and mounts, and logging in to another machine with SSH keys."
+      weight: 15
+      learningOutcomes:
+        - "Install Software With apt"
+        - "Disks, Partitions And Mounts"
+        - "Remote Access With SSH"
+      maturity: draft
+      content:
+        - ref: ATS153
+          repository: "https://github.com/astrona-io/ATS153"
+          path: "."
+          version: "0.1.0"
